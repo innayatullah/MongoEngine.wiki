@@ -52,3 +52,9 @@ Save and Run the application.
 Use any rest client i.e. Postman for Chrome to access your api.
 
 Use following address to access the API *http://localhost:8080/api/Departments/{your-action}*
+
+***
+## Edit 26-02-2016
+* User Management Added
+* Attribute routing added to controllers
+* Used following github project for implementing IdentityUser Management *https://github.com/InspectorIT/MongoDB.AspNet.Identity/tree/v2*
