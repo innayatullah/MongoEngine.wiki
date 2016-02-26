@@ -1,6 +1,8 @@
 A self hosted WebApi project is added in this solution. It acts as a sample application to use MongoEngine to perform CRUD operations on MongoDB.
 
 **NOTE:** *Mongo DB should be installed and running*
+
+I am following [this](http://bitoftech.net/2015/01/21/asp-net-identity-2-with-asp-net-web-api-2-accounts-management/) tutorial to implement WebApi from scratch.
 ***
 Create a console application in visual studio and name it *WebApi*
 
